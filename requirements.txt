@@ -1,4 +1,4 @@
-# Developed and run on Google Colab (Python 3, T4 GPU runtime). Versions are not otherwise pinned.
+# Developed and run on Google Colab (Python 3.12, GPU runtime). Other versions are not pinned.
 numpy
 pandas
 scipy
@@ -6,10 +6,20 @@ scikit-learn
 matplotlib
 seaborn
 shap
+captum
 torch
-opencv-python
+opencv-contrib-python
 openpyxl
 xlrd==2.0.1
 rarfile
-mediapipe==0.10.14
-protobuf==4.25.3
+protobuf==5.28.3
+# MediaPipe 0.10.14 declares protobuf<5 but works with protobuf 5.28.3 (used for the reported results).
+# Install it AFTER protobuf and WITHOUT dependencies so pip keeps protobuf 5.28.3:
+#     pip install --no-deps mediapipe==0.10.14
+# and make sure its own dependencies are present:
+absl-py
+attrs
+flatbuffers
+jax
+jaxlib
+sounddevice

@@ -21,7 +21,8 @@ freeze episodes labelled by two movement-disorder specialists.
 1. Obtain the dataset from the data-availability information in the paper above and place `IMU.rar`, `Videos.rar` and `PDFEinfo.csv` in one Google Drive folder.
 2. Open the notebook in Google Colab (a GPU runtime speeds up the CNN and pose extraction).
 3. Set `DRIVE_ROOT` in the Config cell to your Drive folder. `SUBSET_SUBJECTS = None` runs all 35 subjects.
-4. Run all cells. MediaPipe pose extraction over all videos takes a while on Colab.
+4. Run all cells, starting with the install cell. It pins `protobuf==5.28.3` and `mediapipe==0.10.14` (installed with `--no-deps`) and hides pip's harmless dependency-conflict warnings. If a protobuf/MediaPipe import error appears afterwards, choose Runtime > Restart session and run all cells again; the install is skipped on the second pass.
+5. MediaPipe pose extraction over all videos takes a while on Colab.
 
 Outputs (tables and figures) are written to `/content/pd_fog_fusion_outputs/`. The saved notebook contains the outputs of the run reported in the paper.
 The dataset itself is not included in this repository.
