@@ -1,0 +1,15 @@
+# Developed and run on Google Colab (Python 3, T4 GPU runtime). Versions are not otherwise pinned.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+shap
+torch
+opencv-python
+openpyxl
+xlrd==2.0.1
+rarfile
+mediapipe==0.10.14
+protobuf==4.25.3

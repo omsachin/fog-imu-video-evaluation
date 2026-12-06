@@ -1,0 +1,9 @@
+# data and generated outputs are not tracked
+*.rar
+*.mp4
+*.avi
+Videos/
+IMU/
+pd_fog_fusion_outputs/
+.ipynb_checkpoints/
+__pycache__/
