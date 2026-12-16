@@ -10,7 +10,7 @@ freeze episodes labelled by two movement-disorder specialists.
 ## What the notebook does
 
 1. Loads and pairs IMU and video files; checks the video–IMU time correspondence.
-2. Extracts IMU window statistics (mean, SD, min, max over 2 s windows) and MediaPipe Pose video features (joint angles, trunk lean, velocity, stride).
+2. Extracts IMU window statistics (mean, SD, min, max over 2 s windows) and MediaPipe Pose video features (knee and hip angles, trunk lean).
 3. Trains IMU-only, video-only and fused (feature concatenation) Random Forests for concurrent detection and for prediction 1, 2 and 3 s ahead (2 s primary).
 4. Evaluates beyond window-level AUC: event-level false alarms per hour with a time-shuffled permutation null, Leave-One-Subject-Out validation, calibration (reliability diagram, ECE, Brier), McNemar's test and bootstrap confidence intervals.
 5. SHAP explainability with video-vs-IMU attribution.
